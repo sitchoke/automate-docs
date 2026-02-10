@@ -5,7 +5,7 @@ export default defineConfig({
   base: '/automate-docs/',
   title: "Automate Document (PEAK)",
   description: "This document provides guidelines, examples, and best practices for automating tests and workflows in the PEAK system. It is designed to help developers and QA engineers create reliable, maintainable, and efficient automation scripts.",
-    head: [['link', { rel: 'icon', href: '/images/cypress_dark.png' }]],
+    head: [['link', { rel: 'icon', href: '/image/cypress_dark.png' }]],
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
